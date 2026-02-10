@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Node modules and frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+package-lock.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Except best models (optional - uncomment to keep best models)
+# !checkpoints/**/best_model.pth
+
+# Training outputs
+checkpoints/
+outputs/
+runs/
+logs/
+
+# Data
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.npz
+
+# Except documentation images
+!docs/*.png
+!README_images/*.png
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+.cache/
+
+# TensorBoard
+events.out.tfevents.*
+
+# CSV logs (optional - comment out to keep)
+# *.csv
+
+# Config overrides (keep default config)
+config/*_config.yaml
+!config/default_config.yaml
+
+# OS
+Thumbs.db
+.DS_Store
